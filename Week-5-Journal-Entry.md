@@ -1,0 +1,1 @@
+This week, I worked on creating a plan for how to begin making my game. So far, I plan to begin by tweaking the PipeSpawn Script and the PipeMove Script I used for the Frappy Bird assignment. These scripts will allow me to efficiently spawn in obstacles that the player must avoid.
